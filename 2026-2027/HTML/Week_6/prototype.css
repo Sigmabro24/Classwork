@@ -1,0 +1,33 @@
+td{
+    border: 1px white solid;
+    background-color: white;
+    color:black;
+    padding: 5px;
+
+
+}
+
+html{
+    background-color: lightskyblue;
+    display:flex;
+    justify-content: center;
+    align-content: center;
+
+}
+section{
+    display:flex;
+    justify-content: center;
+    align-content: center;
+    background-color: blue;
+    width:270px;
+
+}
+.box_word{
+    background: transparent;
+    padding-block: 10px;
+
+}
+div{
+    display:inline-block;
+    background-size: 50px;
+}
