@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .container {
+            margin:10px;
+            height: 90vh;
+            display: grid;
+
+        }
+
+        .box {
+            width: 20vw;
+            height: 30vh;
+            background-color: #3498db;
+            margin:5px;
+        }
+        #box5{
+
+            height: 20vh;
+            background-color:pink;
+            margin:5px;
+            grid-column:1/22
+        }
+    </style>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="styles/grid_demo.css">
+</head>
+<body>
+<section class="container">
+    <div id="box5">Box</div>
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+    <div class="box">Box 3</div>
+    <div class="box">Box 4</div>
+
+</section>
+</body>
+</html>

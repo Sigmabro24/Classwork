@@ -1,0 +1,21 @@
+
+
+h1{
+    color: darkgreen;
+}
+.purpleText{
+    color:purple;
+}
+.articleHeading{
+    background-color:darkgreen;
+    color: #dddddd;
+}
+div>p+p{
+    color:brown;
+}
+h2+section{
+    font-size: 25px
+}
+hr{
+    border: black 1px solid;
+}

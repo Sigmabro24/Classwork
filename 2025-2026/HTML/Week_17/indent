@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Title</title>
+        <style>
+            table, th, td {
+                border: 1px solid black;
+            }
+            th {
+                width: 2em;
+            }
+        </style>
+    </head>
+    <body>
+        <table>
+            <tr>
+                <th colspan="2" rowspan="2">TL</th>
+                <td>x</td>
+                <td>x</td>
+                <th colspan="2" rowspan="2">TR</th>
+            </tr>
+            <tr>
+                <td>x</td>
+                <td>x</td>
+            </tr>
+            <tr>
+                <td>x</td>
+                <td>x</td>
+                <th colspan="2" rowspan="2">M</th>
+                <td>x</td>
+                <td>x</td>
+            </tr>
+            <tr>
+                <td>x</td>
+                <td>x</td>
+                <td>x</td>
+                <td>x</td>
+            </tr>
+            <tr>
+                <th colspan="2" rowspan="2">BL</th>
+                <td>x</td>
+                <td>x</td>
+                <th colspan="2" rowspan="2">BR</th>
+            </tr>
+            <tr>
+                <td>x</td>
+                <td>x</td>
+            </tr>
+        </table>
+    </body>
+</html>

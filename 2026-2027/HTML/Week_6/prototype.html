@@ -4,12 +4,36 @@
       <meta charset="UTF-8">
       <title>Title</title>
       <link rel = "stylesheet" href="prototype.css">
-      <style></style>
+      <script>
+        document.addEventListener("DOMContentLoaded",(evt)=>{
+          words =["ate","bat","car","dot"]
+          guess = ""
+
+          function find_table_number(pos) {
+            return
+          }
+
+          document.addEventListener('keyup',(evt)=>{
+            if (evt.key !== "Enter"){
+              guess += evt.key
+              console.log(guess)
+            } else {
+              if (words.indexOf(guess) >=0 ){
+                position= words.indexOf(guess)
+                console.log(find_table_number(position))
+              }
+
+            }
+            // console.log(evt.key)
+          })
+        })
+      </script>
+
   </head>
   <body>
-    <section>
+    <section class="container">
       <div>
-        <table>
+        <table class="marginright">
           <tr>
             <td></td>
             <td></td>
@@ -43,7 +67,7 @@
         </table>
       </div>
       <div>
-        <table>
+        <table class="marginright">
           <tr>
             <td></td>
             <td></td>
@@ -83,7 +107,7 @@
         </table>
       </div>
       <div>
-        <table>
+        <table class="marginright">
           <tr>
             <td></td>
             <td></td>

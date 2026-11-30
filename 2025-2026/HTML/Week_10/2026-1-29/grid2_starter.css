@@ -1,0 +1,51 @@
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    .container {
+        margin: 0;
+        height: 100vh;
+        display:grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr 3fr 1fr;
+        grid-template-areas: "Logo Center Center Search"
+        "Nav Nav Nav Nav"
+        "Column Column Column2 Column2"
+        "Footer Footer Footer Footer";
+
+
+
+
+    }
+
+    #logo{
+        grid-area: Logo;
+        background-color: #d0d0f5;
+    }
+    #heading{
+        grid-area:Center;
+        background-color: lightsalmon;
+    }
+    #search{
+        grid-area:Search;
+        background-color: lightgreen;
+    }
+    nav{
+        grid-area: Nav;
+        background-color: lightyellow;
+    }
+    #col1{
+        grid-area: Column;
+        background-color: lightblue;
+    }
+    #col2{
+        grid-area: Column2;
+        background-color:lightslategrey;
+    }
+    footer{
+        grid-area: Footer;
+        background-color: lightseagreen;
+    }

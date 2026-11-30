@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+      <meta charset="UTF-8">
+      <title>Title</title>
+    <script>
+      document.addEventListener("DOMContentLoaded", (e)=>{
+        const addButton = document.getElementById("btn1")
+        const result = document.getElementById("result")
+        addButton.addEventListener("click",(btnEvent)=>{
+          const num1 = parseFloat(document.getElementById("num1").value)
+          console.log(num1)
+          const num2 = parseFloat(document.getElementById("num2").value)
+          console.log(num2)
+          result.textContent = num1+num2
+        })
+      })
+      document.addEventListener("DOMContentLoaded", (e)=> {
+        const subtractButton = document.getElementById("btn2")
+        const result = document.getElementById("result")
+        subtractButton.addEventListener("click", (btnEvent) => {
+          const num1 = parseFloat(document.getElementById("num1").value)
+          console.log(num1)
+          const num2 = parseFloat(document.getElementById("num2").value)
+          console.log(num2)
+          result.textContent = num1 - num2
+        })
+      })
+
+        document.addEventListener("DOMContentLoaded", (e)=>{
+          const multiplyButton = document.getElementById("btn3")
+          const result = document.getElementById("result")
+          multiplyButton.addEventListener("click",(btnEvent)=>{
+            const num1 = parseFloat(document.getElementById("num1").value)
+            console.log(num1)
+            const num2 = parseFloat(document.getElementById("num2").value)
+            console.log(num2)
+            result.textContent = num1*num2
+          })
+        })
+        document.addEventListener("DOMContentLoaded", (e)=>{
+          const divideButton = document.getElementById("btn4")
+          const result = document.getElementById("result")
+          divideButton.addEventListener("click",(btnEvent)=>{
+            const num1 = parseFloat(document.getElementById("num1").value)
+            console.log(num1)
+            const num2 = parseFloat(document.getElementById("num2").value)
+            console.log(num2)
+            result.textContent = num1/num2
+          })
+        })
+    </script>
+  </head>
+  <body>
+    <h1>Calculator</h1>
+    <input type="number" id="num1"><button id="btn1">Add</button>
+    <button id="btn2">Subtract</button>
+    <button id="btn3">Multiply</button>
+    <button id="btn4">Divide</button>
+
+    <input type="number" id="num2"><span id="result"></span>
+  </body>
+</html>
